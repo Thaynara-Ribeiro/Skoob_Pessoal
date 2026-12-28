@@ -36,7 +36,7 @@ Aplicação de linha de comando (CLI) em Python desenvolvida para registrar, org
 Com o Python 3 instalado, execute no terminal:
 
 ```bash
-python skoob.py
+Skoob-Pessoal/versao-1.0/skoob.py
 
 
 
