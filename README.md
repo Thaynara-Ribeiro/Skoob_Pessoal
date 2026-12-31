@@ -31,12 +31,28 @@ Aplicação de linha de comando (CLI) em Python desenvolvida para registrar, org
 * **v1.2:** Refatorar validações e ações do menu em funções reutilizáveis.
 * **v2.0:** Salvar e carregar os registros automaticamente em arquivo `JSON`.
 
+# 📚 Skoob Pessoal — versão 1.1
+
+Aplicação de linha de comando (CLI) em Python desenvolvida para registrar, organizar e acompanhar leituras mensais. 
+
+Quando comparamos com a versão anterior tivemos alguns avanços quando analisamos o fechamento do programa, estamos ciente que antes o While encerra sem o consolidado de leituras, já na versão atual o programa calcula fora do While exibindo na tela o total + distribuição mensal, na exibição dos meses a verão anterior mostrava unicamente o número bruto (Mês 1, Mês 3...) com o mapeamento dos meses via .get() mostramos o nome do mês correspondente (Janeiro, Fevereiro, Março...) na ordem do resumo não tínhamos uma ordenação especificas de chaves, mas na versão atual utilizamos o sorted para listar os meses em ordem crescente independente da ordem de cadastro, tivemos também uma tratativa no retorno ao usuário, pois, dependendo das leituras realizadas no mês o programa será capaz de aplicar um retorno utilizando (Pluralização Condicional) Livro ou Livros. Exemplo: "Você leu 3 livros" ou "Você leu 1 livro".
+
+## 🚀 Conceitos e Habilidades Aplicadas
+
+* **Estruturas aninhadas e agregação:** Combinar listas de dicionários (livros) com dicionário de frequência (contagem_por_mes), usando colchetes [mes] como chave (rótulo), não como índice posicional.
+* **Acesso defensivo a dicionários:** Usar .get(chave, fallback) em vez de indexação direta quando há risco de chave ausente ou fora do esperado.
+* **Validação de entrada e UX de CLI:** .strip(), .isdigit(), checagem de intervalo 1..12, mensagens de vazio e continue para recuperar o fluxo.
+* **Leitura de código e revisão incremental:** Identificar NameError (uso de mes no lugar livro["mes"]) bugs de estado preso fora de laço e reuso de constantes antes de commit.
+
+## 🗺️ Próximos Passos
+
+* **v1.2:** Refatorar validações e ações do menu em funções reutilizáveis.
+* **v2.0:** Salvar e carregar os registros automaticamente em arquivo `JSON`.
+
 ## ▶️ Como Executar (Versão Selecionada)
 
 Com o Python 3 instalado, execute no terminal:
 
 ```bash
-Skoob-Pessoal/versao-1.0/skoob.py
-
-
-
+python3 Skoob-Pessoal/versao-1.0/skoob.py
+python3 Skoob-Pessoal/versao-1.1/skoob.py
